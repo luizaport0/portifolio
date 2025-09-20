@@ -1,1 +1,9 @@
 #Portifólio Luiza. 
+
+
+
+```bash
+git add .
+git commit -m "mensagem do commit"
+git push
+```
