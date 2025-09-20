@@ -1,6 +1,7 @@
-const myCarouselElement = document.querySelector('#carrosselLuiza')
+$('#carrosselLuiza').carousel({
+  interval: 2000
+})
 
-const carousel = new bootstrap.Carousel(myCarouselElement, {
-  interval: 2000,
-  touch: false
+$('#carrosselLuiza').on('slide.bs.carousel', function () {
+  alert();
 })

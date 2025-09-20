@@ -2,3 +2,38 @@
 @import "https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css";
 
 
+h5 {
+    color:rgb(232, 239, 241) !important 
+}   
+
+body {
+    background-color: rgb(12, 36, 58) !important;
+    flex: 1;
+    height: 100%; 
+    margin: 0; 
+
+}
+
+
+html {
+    height: 100%;
+    margin: 0; 
+}
+
+main {
+    min-height: 100%; 
+    display: flex;
+    flex-direction: column;
+     background-color: rgb(12, 36, 58) !important;
+}
+
+footer {
+    margin-top: auto; 
+     background-color: rgb(12, 36, 58) !important;
+}
+ 
+
+.paragrafo {
+    color:black !important;
+}
+
